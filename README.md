@@ -126,7 +126,7 @@ event-driven-microservices-kafka-lab/
 ### Step 1: Clone the Repository
 
 ```bash
-git clone https://github.com/nimashag/event-driven-microservices-kafka-lab.git
+git clone https://github.com/IT22927316/Owner-avatar-event-driven-microservices-kafka-lab
 cd event-driven-microservices-kafka-lab
 ```
 
